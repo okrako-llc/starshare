@@ -1,0 +1,2 @@
+# 旧アドレス（Netlifyの初期ドメイン）で開いた人を新しいドメインへ送る
+https://starshare-corp.netlify.app/*  https://starshare-inc.com/:splat  301!
